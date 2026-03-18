@@ -1,0 +1,73 @@
+{
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_custom_target"
+		],
+		"files" : 
+		[
+			"/root/mxen_ws/build/wx250s_interface/wx250s_interface__rs/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 35,
+				"parent" : 0
+			}
+		]
+	},
+	"id" : "wx250s_interface__rs::@f16b0f1c28d6ee34f40b",
+	"name" : "wx250s_interface__rs",
+	"paths" : 
+	{
+		"build" : "wx250s_interface__rs",
+		"source" : "/root/mxen_ws/build/wx250s_interface/wx250s_interface__rs"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				1,
+				2
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "/root/mxen_ws/build/wx250s_interface/wx250s_interface__rs/CMakeFiles/wx250s_interface__rs",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/root/mxen_ws/build/wx250s_interface/wx250s_interface__rs/CMakeFiles/wx250s_interface__rs.rule",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/root/mxen_ws/build/wx250s_interface/rosidl_generator_rs/wx250s_interface/rust/src/lib.rs.rule",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "UTILITY"
+}

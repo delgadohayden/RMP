@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "wx250s_interface__py",
+		"source" : "/root/mxen_ws/build/wx250s_interface/wx250s_interface__py"
+	}
+}

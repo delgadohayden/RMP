@@ -1,0 +1,5 @@
+[console_scripts]
+gripper = wx250s.grippernode:main
+homing = wx250s.homingnode:main
+joint_ptp = wx250s.joint_ptp_node:main
+joint_state = wx250s.joint_state_node:main

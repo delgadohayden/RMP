@@ -1,0 +1,8 @@
+<launch>
+  <executable cmd="xarmserver"/>
+
+  <node pkg="wx250s" exec="homing"/>
+  <node pkg="wx250s" exec="gripper"/>
+  <node pkg="wx250s" exec="joint_state"/>
+  <node pkg="wx250s" exec="joint_ptp"/>
+</launch>

@@ -1,0 +1,267 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-abc6df1e5d6b173e3c84.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						16,
+						17,
+						18,
+						19
+					]
+				},
+				{
+					"build" : "wx250s_interface__py",
+					"jsonFile" : "directory-wx250s_interface__py-a457ef5c7184f3f0c562.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/root/mxen_ws/build/wx250s_interface/wx250s_interface__py",
+					"targetIndexes" : 
+					[
+						5
+					]
+				},
+				{
+					"build" : "wx250s_interface__rs",
+					"jsonFile" : "directory-wx250s_interface__rs-b88a23892fa3878e1a97.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/root/mxen_ws/build/wx250s_interface/wx250s_interface__rs",
+					"targetIndexes" : 
+					[
+						15
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "wx250s_interface",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_wx250s_interface_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_wx250s_interface_egg-4ff587da7b04b8283083.json",
+					"name" : "ament_cmake_python_build_wx250s_interface_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_wx250s_interface::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_wx250s_interface-149ee8c3123473254923.json",
+					"name" : "ament_cmake_python_copy_wx250s_interface",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-1b3e0adaae09baf6360c.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "wx250s_interface::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-wx250s_interface-991e4daf589f64ed59c9.json",
+					"name" : "wx250s_interface",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "wx250s_interface__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-wx250s_interface__cpp-27463be127d41dd2add1.json",
+					"name" : "wx250s_interface__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "wx250s_interface__py::@e3d82962d89c10ab75cd",
+					"jsonFile" : "target-wx250s_interface__py-9bedd5cd37efaa6dc3de.json",
+					"name" : "wx250s_interface__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "wx250s_interface__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-wx250s_interface__rosidl_generator_c-1d5d1ac51370dd740d9c.json",
+					"name" : "wx250s_interface__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "wx250s_interface__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-wx250s_interface__rosidl_generator_py-7941643e39327575608e.json",
+					"name" : "wx250s_interface__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "wx250s_interface__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-wx250s_interface__rosidl_generator_type_description-de97f658798b76a7bd97.json",
+					"name" : "wx250s_interface__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "wx250s_interface__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-wx250s_interface__rosidl_typesupport_c-fac2506c4d54519646e6.json",
+					"name" : "wx250s_interface__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "wx250s_interface__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-wx250s_interface__rosidl_typesupport_cpp-6d8c85d6f57e114fd464.json",
+					"name" : "wx250s_interface__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "wx250s_interface__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-wx250s_interface__rosidl_typesupport_fastrtps_c-5d7f6d3559eca8967e9e.json",
+					"name" : "wx250s_interface__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "wx250s_interface__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-wx250s_interface__rosidl_typesupport_fastrtps_cpp-1e86e9315152ecbd474a.json",
+					"name" : "wx250s_interface__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "wx250s_interface__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-wx250s_interface__rosidl_typesupport_introspection_c-de0bf994e8a3936faab1.json",
+					"name" : "wx250s_interface__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "wx250s_interface__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-wx250s_interface__rosidl_typesupport_introspection_cpp-f863be045e8485d29d82.json",
+					"name" : "wx250s_interface__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "wx250s_interface__rs::@f16b0f1c28d6ee34f40b",
+					"jsonFile" : "target-wx250s_interface__rs-a59b7d5eafe7825c0bcf.json",
+					"name" : "wx250s_interface__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "wx250s_interface_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-wx250s_interface_s__rosidl_typesupport_c-9f9e3413a27cd37abd4a.json",
+					"name" : "wx250s_interface_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "wx250s_interface_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-wx250s_interface_s__rosidl_typesupport_fastrtps_c-90a1b4a427ea1a29e26b.json",
+					"name" : "wx250s_interface_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "wx250s_interface_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-wx250s_interface_s__rosidl_typesupport_introspection_c-c40da89110379448d90f.json",
+					"name" : "wx250s_interface_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "wx250s_interface_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-wx250s_interface_uninstall-c9ef24b7b790adb14510.json",
+					"name" : "wx250s_interface_uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/root/mxen_ws/build/wx250s_interface",
+		"source" : "/root/mxen_ws/src/wx250s_interface"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

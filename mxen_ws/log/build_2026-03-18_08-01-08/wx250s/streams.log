@@ -1,0 +1,53 @@
+[1.365s] Invoking command in '/root/mxen_ws/src/wx250s': PYTHONPATH=/root/mxen_ws/build/wx250s/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/mxen_ws/install/wx250s/lib/python3.12/site-packages:/root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages:/root/mxen_ws/install/wx250s/lib/python3.12/site-packages:/opt/ros/kilted/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/wx250s build --build-base /root/mxen_ws/build/wx250s/build install --record /root/mxen_ws/build/wx250s/install.log --single-version-externally-managed install_data
+[1.803s] running egg_info
+[1.804s] creating ../../build/wx250s/wx250s.egg-info
+[1.844s] writing ../../build/wx250s/wx250s.egg-info/PKG-INFO
+[1.845s] writing dependency_links to ../../build/wx250s/wx250s.egg-info/dependency_links.txt
+[1.846s] writing entry points to ../../build/wx250s/wx250s.egg-info/entry_points.txt
+[1.847s] writing requirements to ../../build/wx250s/wx250s.egg-info/requires.txt
+[1.847s] writing top-level names to ../../build/wx250s/wx250s.egg-info/top_level.txt
+[1.848s] writing manifest file '../../build/wx250s/wx250s.egg-info/SOURCES.txt'
+[1.955s] reading manifest file '../../build/wx250s/wx250s.egg-info/SOURCES.txt'
+[1.955s] writing manifest file '../../build/wx250s/wx250s.egg-info/SOURCES.txt'
+[1.957s] running build
+[1.957s] running build_py
+[1.957s] creating /root/mxen_ws/build/wx250s/build
+[1.958s] creating /root/mxen_ws/build/wx250s/build/lib
+[1.961s] creating /root/mxen_ws/build/wx250s/build/lib/wx250s
+[1.962s] copying wx250s/homingnode.py -> /root/mxen_ws/build/wx250s/build/lib/wx250s
+[1.963s] copying wx250s/grippernode.py -> /root/mxen_ws/build/wx250s/build/lib/wx250s
+[1.964s] copying wx250s/__init__.py -> /root/mxen_ws/build/wx250s/build/lib/wx250s
+[1.964s] copying wx250s/joint_ptp_node.py -> /root/mxen_ws/build/wx250s/build/lib/wx250s
+[1.964s] copying wx250s/joint_state_node.py -> /root/mxen_ws/build/wx250s/build/lib/wx250s
+[1.965s] copying wx250s/py.typed -> /root/mxen_ws/build/wx250s/build/lib/wx250s
+[1.966s] running install
+[1.982s] running install_lib
+[2.014s] creating /root/mxen_ws/install/wx250s/lib/python3.12/site-packages/wx250s
+[2.015s] copying /root/mxen_ws/build/wx250s/build/lib/wx250s/grippernode.py -> /root/mxen_ws/install/wx250s/lib/python3.12/site-packages/wx250s
+[2.016s] copying /root/mxen_ws/build/wx250s/build/lib/wx250s/__init__.py -> /root/mxen_ws/install/wx250s/lib/python3.12/site-packages/wx250s
+[2.017s] copying /root/mxen_ws/build/wx250s/build/lib/wx250s/py.typed -> /root/mxen_ws/install/wx250s/lib/python3.12/site-packages/wx250s
+[2.017s] copying /root/mxen_ws/build/wx250s/build/lib/wx250s/joint_ptp_node.py -> /root/mxen_ws/install/wx250s/lib/python3.12/site-packages/wx250s
+[2.017s] copying /root/mxen_ws/build/wx250s/build/lib/wx250s/homingnode.py -> /root/mxen_ws/install/wx250s/lib/python3.12/site-packages/wx250s
+[2.018s] copying /root/mxen_ws/build/wx250s/build/lib/wx250s/joint_state_node.py -> /root/mxen_ws/install/wx250s/lib/python3.12/site-packages/wx250s
+[2.020s] byte-compiling /root/mxen_ws/install/wx250s/lib/python3.12/site-packages/wx250s/grippernode.py to grippernode.cpython-312.pyc
+[2.023s] byte-compiling /root/mxen_ws/install/wx250s/lib/python3.12/site-packages/wx250s/__init__.py to __init__.cpython-312.pyc
+[2.023s] byte-compiling /root/mxen_ws/install/wx250s/lib/python3.12/site-packages/wx250s/joint_ptp_node.py to joint_ptp_node.cpython-312.pyc
+[2.026s] byte-compiling /root/mxen_ws/install/wx250s/lib/python3.12/site-packages/wx250s/homingnode.py to homingnode.cpython-312.pyc
+[2.027s] byte-compiling /root/mxen_ws/install/wx250s/lib/python3.12/site-packages/wx250s/joint_state_node.py to joint_state_node.cpython-312.pyc
+[2.028s] running install_data
+[2.028s] creating /root/mxen_ws/install/wx250s/share/ament_index
+[2.029s] creating /root/mxen_ws/install/wx250s/share/ament_index/resource_index
+[2.030s] creating /root/mxen_ws/install/wx250s/share/ament_index/resource_index/packages
+[2.031s] copying resource/wx250s -> /root/mxen_ws/install/wx250s/share/ament_index/resource_index/packages
+[2.031s] copying package.xml -> /root/mxen_ws/install/wx250s/share/wx250s
+[2.032s] creating /root/mxen_ws/install/wx250s/share/wx250s/launch
+[2.033s] copying launch/wx250s_launch.xml -> /root/mxen_ws/install/wx250s/share/wx250s/launch
+[2.033s] running install_egg_info
+[2.064s] Copying ../../build/wx250s/wx250s.egg-info to /root/mxen_ws/install/wx250s/lib/python3.12/site-packages/wx250s-0.0.0-py3.12.egg-info
+[2.067s] running install_scripts
+[2.240s] Installing gripper script to /root/mxen_ws/install/wx250s/lib/wx250s
+[2.241s] Installing homing script to /root/mxen_ws/install/wx250s/lib/wx250s
+[2.242s] Installing joint_ptp script to /root/mxen_ws/install/wx250s/lib/wx250s
+[2.242s] Installing joint_state script to /root/mxen_ws/install/wx250s/lib/wx250s
+[2.242s] writing list of installed files to '/root/mxen_ws/build/wx250s/install.log'
+[2.310s] Invoked command in '/root/mxen_ws/src/wx250s' returned '0': PYTHONPATH=/root/mxen_ws/build/wx250s/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/mxen_ws/install/wx250s/lib/python3.12/site-packages:/root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages:/root/mxen_ws/install/wx250s/lib/python3.12/site-packages:/opt/ros/kilted/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/wx250s build --build-base /root/mxen_ws/build/wx250s/build install --record /root/mxen_ws/build/wx250s/install.log --single-version-externally-managed install_data

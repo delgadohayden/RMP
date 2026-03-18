@@ -1,0 +1,4 @@
+Invoking command in '/root/mxen_ws/build/wx250s_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/mxen_ws/install/wx250s:/opt/ros/kilted /usr/bin/cmake --build /root/mxen_ws/build/wx250s_interface -- -j8 -l8
+Invoked command in '/root/mxen_ws/build/wx250s_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/mxen_ws/install/wx250s:/opt/ros/kilted /usr/bin/cmake --build /root/mxen_ws/build/wx250s_interface -- -j8 -l8
+Invoking command in '/root/mxen_ws/build/wx250s_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/mxen_ws/install/wx250s:/opt/ros/kilted /usr/bin/cmake --install /root/mxen_ws/build/wx250s_interface
+Invoked command in '/root/mxen_ws/build/wx250s_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/mxen_ws/install/wx250s:/opt/ros/kilted /usr/bin/cmake --install /root/mxen_ws/build/wx250s_interface

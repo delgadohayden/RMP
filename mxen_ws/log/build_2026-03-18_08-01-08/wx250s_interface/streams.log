@@ -1,0 +1,244 @@
+[0.070s] Invoking command in '/root/mxen_ws/build/wx250s_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/mxen_ws/install/wx250s:/opt/ros/kilted /usr/bin/cmake /root/mxen_ws/src/wx250s_interface -DCMAKE_INSTALL_PREFIX=/root/mxen_ws/install/wx250s_interface
+[0.710s] -- The C compiler identification is GNU 13.3.0
+[1.099s] -- The CXX compiler identification is GNU 13.3.0
+[1.161s] -- Detecting C compiler ABI info
+[1.544s] -- Detecting C compiler ABI info - done
+[1.585s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.586s] -- Detecting C compile features
+[1.588s] -- Detecting C compile features - done
+[1.623s] -- Detecting CXX compiler ABI info
+[2.064s] -- Detecting CXX compiler ABI info - done
+[2.091s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.092s] -- Detecting CXX compile features
+[2.093s] -- Detecting CXX compile features - done
+[2.099s] -- Found ament_cmake: 2.7.5 (/opt/ros/kilted/share/ament_cmake/cmake)
+[2.466s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.718s] -- Found rosidl_default_generators: 1.7.2 (/opt/ros/kilted/share/rosidl_default_generators/cmake)
+[2.736s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.907s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.071s] -- Found rosidl_adapter: 4.9.6 (/opt/ros/kilted/share/rosidl_adapter/cmake)
+[4.572s] -- Found ament_cmake_ros_core: 0.14.7 (/opt/ros/kilted/share/ament_cmake_ros_core/cmake)
+[5.602s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.638s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[7.785s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[7.926s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[7.933s] -- Found ament_lint_auto: 0.19.2 (/opt/ros/kilted/share/ament_lint_auto/cmake)
+[7.981s] -- Added test 'lint_cmake' to check CMake code style
+[7.988s] -- Added test 'xmllint' to check XML markup files
+[7.997s] -- Configuring done (7.9s)
+[8.109s] -- Generating done (0.1s)
+[8.148s] -- Build files have been written to: /root/mxen_ws/build/wx250s_interface
+[8.171s] Invoked command in '/root/mxen_ws/build/wx250s_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/mxen_ws/install/wx250s:/opt/ros/kilted /usr/bin/cmake /root/mxen_ws/src/wx250s_interface -DCMAKE_INSTALL_PREFIX=/root/mxen_ws/install/wx250s_interface
+[8.173s] Invoking command in '/root/mxen_ws/build/wx250s_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/mxen_ws/install/wx250s:/opt/ros/kilted /usr/bin/cmake --build /root/mxen_ws/build/wx250s_interface -- -j8 -l8
+[8.274s] [  5%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[8.274s] [  5%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[8.293s] [  5%] Built target ament_cmake_python_copy_wx250s_interface
+[8.777s] running egg_info
+[8.779s] creating wx250s_interface.egg-info
+[8.792s] [  5%] Built target wx250s_interface__rosidl_generator_type_description
+[8.815s] writing wx250s_interface.egg-info/PKG-INFO
+[8.815s] writing dependency_links to wx250s_interface.egg-info/dependency_links.txt
+[8.816s] [  8%] [34m[1mGenerating C code for ROS interfaces[0m
+[8.816s] writing top-level names to wx250s_interface.egg-info/top_level.txt
+[8.817s] writing manifest file 'wx250s_interface.egg-info/SOURCES.txt'
+[8.838s] [ 11%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[8.900s] [ 11%] Built target wx250s_interface__rs
+[8.927s] reading manifest file 'wx250s_interface.egg-info/SOURCES.txt'
+[8.928s] writing manifest file 'wx250s_interface.egg-info/SOURCES.txt'
+[8.994s] [ 11%] Built target ament_cmake_python_build_wx250s_interface_egg
+[9.975s] [ 11%] Built target wx250s_interface__cpp
+[10.100s] [ 14%] [32mBuilding C object CMakeFiles/wx250s_interface__rosidl_generator_c.dir/rosidl_generator_c/wx250s_interface/action/detail/joint_ptp__description.c.o[0m
+[10.105s] [ 17%] [32mBuilding C object CMakeFiles/wx250s_interface__rosidl_generator_c.dir/rosidl_generator_c/wx250s_interface/action/detail/joint_ptp__functions.c.o[0m
+[10.106s] [ 20%] [32mBuilding C object CMakeFiles/wx250s_interface__rosidl_generator_c.dir/rosidl_generator_c/wx250s_interface/action/detail/joint_ptp__type_support.c.o[0m
+[10.574s] [ 22%] [32m[1mLinking C shared library libwx250s_interface__rosidl_generator_c.so[0m
+[10.650s] [ 22%] Built target wx250s_interface__rosidl_generator_c
+[10.670s] [ 25%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[10.670s] [ 31%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[10.670s] [ 34%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[10.671s] [ 34%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[10.671s] [ 37%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[10.671s] [ 40%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[11.420s] [ 42%] [32mBuilding CXX object CMakeFiles/wx250s_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/wx250s_interface/action/joint_ptp__type_support.cpp.o[0m
+[11.451s] [ 45%] [32mBuilding CXX object CMakeFiles/wx250s_interface__rosidl_typesupport_c.dir/rosidl_typesupport_c/wx250s_interface/action/joint_ptp__type_support.cpp.o[0m
+[11.611s] [ 48%] [32mBuilding CXX object CMakeFiles/wx250s_interface__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/wx250s_interface/action/detail/joint_ptp__type_support.cpp.o[0m
+[11.622s] [ 51%] [32m[1mLinking CXX shared library libwx250s_interface__rosidl_typesupport_c.so[0m
+[11.653s] [ 54%] [32mBuilding C object CMakeFiles/wx250s_interface__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/wx250s_interface/action/detail/joint_ptp__type_support.c.o[0m
+[11.718s] [ 54%] Built target wx250s_interface__rosidl_typesupport_c
+[11.794s] [ 57%] [32m[1mLinking C shared library libwx250s_interface__rosidl_typesupport_introspection_c.so[0m
+[11.860s] [ 57%] Built target wx250s_interface__rosidl_typesupport_introspection_c
+[11.907s] [ 60%] [32mBuilding CXX object CMakeFiles/wx250s_interface__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/wx250s_interface/action/detail/dds_fastrtps/joint_ptp__type_support.cpp.o[0m
+[11.918s] [ 62%] [32mBuilding CXX object CMakeFiles/wx250s_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/wx250s_interface/action/detail/joint_ptp__type_support_c.cpp.o[0m
+[13.114s] [ 65%] [32m[1mLinking CXX shared library libwx250s_interface__rosidl_typesupport_cpp.so[0m
+[13.249s] [ 68%] [32m[1mLinking CXX shared library libwx250s_interface__rosidl_typesupport_fastrtps_c.so[0m
+[13.252s] [ 71%] [32m[1mLinking CXX shared library libwx250s_interface__rosidl_typesupport_introspection_cpp.so[0m
+[13.310s] [ 71%] Built target wx250s_interface__rosidl_typesupport_cpp
+[13.364s] [ 71%] Built target wx250s_interface__rosidl_typesupport_fastrtps_c
+[13.419s] [ 71%] Built target wx250s_interface__rosidl_typesupport_introspection_cpp
+[14.201s] [ 74%] [32m[1mLinking CXX shared library libwx250s_interface__rosidl_typesupport_fastrtps_cpp.so[0m
+[14.386s] [ 74%] Built target wx250s_interface__rosidl_typesupport_fastrtps_cpp
+[14.424s] [ 74%] Built target wx250s_interface
+[14.460s] [ 77%] [34m[1mGenerating Python code for ROS interfaces[0m
+[16.033s] [ 77%] Built target wx250s_interface__py
+[16.094s] [ 80%] [32mBuilding C object CMakeFiles/wx250s_interface__rosidl_generator_py.dir/rosidl_generator_py/wx250s_interface/action/_joint_ptp_s.c.o[0m
+[16.796s] [ 82%] [32m[1mLinking C shared library libwx250s_interface__rosidl_generator_py.so[0m
+[16.877s] [ 82%] Built target wx250s_interface__rosidl_generator_py
+[16.919s] [ 85%] [32mBuilding C object CMakeFiles/wx250s_interface_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/wx250s_interface/_wx250s_interface_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[16.923s] [ 91%] [32mBuilding C object CMakeFiles/wx250s_interface_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/wx250s_interface/_wx250s_interface_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[16.923s] [ 91%] [32mBuilding C object CMakeFiles/wx250s_interface_s__rosidl_typesupport_c.dir/rosidl_generator_py/wx250s_interface/_wx250s_interface_s.ep.rosidl_typesupport_c.c.o[0m
+[17.236s] [ 94%] [32m[1mLinking C shared module rosidl_generator_py/wx250s_interface/wx250s_interface_s__rosidl_typesupport_introspection_c.so[0m
+[17.253s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/wx250s_interface/wx250s_interface_s__rosidl_typesupport_c.so[0m
+[17.264s] [100%] [32m[1mLinking C shared module rosidl_generator_py/wx250s_interface/wx250s_interface_s__rosidl_typesupport_fastrtps_c.so[0m
+[17.313s] [100%] Built target wx250s_interface_s__rosidl_typesupport_introspection_c
+[17.321s] [100%] Built target wx250s_interface_s__rosidl_typesupport_c
+[17.333s] [100%] Built target wx250s_interface_s__rosidl_typesupport_fastrtps_c
+[17.356s] Invoked command in '/root/mxen_ws/build/wx250s_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/mxen_ws/install/wx250s:/opt/ros/kilted /usr/bin/cmake --build /root/mxen_ws/build/wx250s_interface -- -j8 -l8
+[17.373s] Invoking command in '/root/mxen_ws/build/wx250s_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/mxen_ws/install/wx250s:/opt/ros/kilted /usr/bin/cmake --install /root/mxen_ws/build/wx250s_interface
+[17.387s] -- Install configuration: ""
+[17.390s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/ament_index/resource_index/rosidl_interfaces/wx250s_interface
+[17.391s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/action/JointPTP.json
+[17.392s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface
+[17.395s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/msg
+[17.395s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/msg/rosidl_generator_c__visibility_control.h
+[17.396s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action
+[17.396s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/joint_ptp.h
+[17.396s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail
+[17.397s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__type_support.h
+[17.397s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__functions.h
+[17.398s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__type_support.c
+[17.398s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__struct.h
+[17.398s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__description.c
+[17.399s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__functions.c
+[17.400s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/environment/library_path.sh
+[17.400s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/environment/library_path.dsv
+[17.401s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/libwx250s_interface__rosidl_generator_c.so
+[17.402s] -- Set non-toolchain portion of runtime path of "/root/mxen_ws/install/wx250s_interface/lib/libwx250s_interface__rosidl_generator_c.so" to ""
+[17.402s] -- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface
+[17.403s] -- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/msg
+[17.403s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[17.403s] -- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action
+[17.404s] -- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail
+[17.404s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__rosidl_typesupport_fastrtps_c.h
+[17.404s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/libwx250s_interface__rosidl_typesupport_fastrtps_c.so
+[17.405s] -- Set non-toolchain portion of runtime path of "/root/mxen_ws/install/wx250s_interface/lib/libwx250s_interface__rosidl_typesupport_fastrtps_c.so" to ""
+[17.405s] -- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface
+[17.405s] -- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/msg
+[17.405s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[17.406s] -- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action
+[17.406s] -- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail
+[17.406s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__rosidl_typesupport_introspection_c.h
+[17.406s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__type_support.c
+[17.406s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/libwx250s_interface__rosidl_typesupport_introspection_c.so
+[17.407s] -- Set non-toolchain portion of runtime path of "/root/mxen_ws/install/wx250s_interface/lib/libwx250s_interface__rosidl_typesupport_introspection_c.so" to ""
+[17.408s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/libwx250s_interface__rosidl_typesupport_c.so
+[17.408s] -- Set non-toolchain portion of runtime path of "/root/mxen_ws/install/wx250s_interface/lib/libwx250s_interface__rosidl_typesupport_c.so" to ""
+[17.408s] -- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface
+[17.409s] -- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/msg
+[17.409s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/msg/rosidl_generator_cpp__visibility_control.hpp
+[17.410s] -- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action
+[17.410s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/joint_ptp.hpp
+[17.410s] -- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail
+[17.411s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__type_support.hpp
+[17.411s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__builder.hpp
+[17.412s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__traits.hpp
+[17.412s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__struct.hpp
+[17.412s] -- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface
+[17.412s] -- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/msg
+[17.412s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[17.413s] -- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action
+[17.413s] -- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail
+[17.413s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/dds_fastrtps
+[17.414s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__rosidl_typesupport_fastrtps_cpp.hpp
+[17.415s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/libwx250s_interface__rosidl_typesupport_fastrtps_cpp.so
+[17.417s] -- Set non-toolchain portion of runtime path of "/root/mxen_ws/install/wx250s_interface/lib/libwx250s_interface__rosidl_typesupport_fastrtps_cpp.so" to ""
+[17.417s] -- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface
+[17.417s] -- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action
+[17.418s] -- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail
+[17.418s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__type_support.cpp
+[17.419s] -- Installing: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__rosidl_typesupport_introspection_cpp.hpp
+[17.419s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/libwx250s_interface__rosidl_typesupport_introspection_cpp.so
+[17.420s] -- Set non-toolchain portion of runtime path of "/root/mxen_ws/install/wx250s_interface/lib/libwx250s_interface__rosidl_typesupport_introspection_cpp.so" to ""
+[17.420s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/libwx250s_interface__rosidl_typesupport_cpp.so
+[17.421s] -- Set non-toolchain portion of runtime path of "/root/mxen_ws/install/wx250s_interface/lib/libwx250s_interface__rosidl_typesupport_cpp.so" to ""
+[17.422s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/environment/pythonpath.sh
+[17.423s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/environment/pythonpath.dsv
+[17.423s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface-0.0.0-py3.12.egg-info
+[17.426s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface-0.0.0-py3.12.egg-info/PKG-INFO
+[17.426s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface-0.0.0-py3.12.egg-info/top_level.txt
+[17.427s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface-0.0.0-py3.12.egg-info/SOURCES.txt
+[17.427s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface-0.0.0-py3.12.egg-info/dependency_links.txt
+[17.427s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface
+[17.428s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/wx250s_interface_s__rosidl_typesupport_introspection_c.so
+[17.428s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/_wx250s_interface_s.ep.rosidl_typesupport_c.c
+[17.428s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/action
+[17.429s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/action/_joint_ptp.py
+[17.430s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/action/__init__.py
+[17.430s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/action/_joint_ptp_s.c
+[17.430s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/_wx250s_interface_s.ep.rosidl_typesupport_introspection_c.c
+[17.431s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/__init__.py
+[17.431s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/wx250s_interface_s__rosidl_typesupport_fastrtps_c.so
+[17.432s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/_wx250s_interface_s.ep.rosidl_typesupport_fastrtps_c.c
+[17.432s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/wx250s_interface_s__rosidl_typesupport_c.so
+[17.531s] Listing '/root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface'...
+[17.531s] Compiling '/root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/__init__.py'...
+[17.532s] Listing '/root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/action'...
+[17.532s] Compiling '/root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/action/__init__.py'...
+[17.532s] Compiling '/root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/action/_joint_ptp.py'...
+[17.548s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/wx250s_interface_s__rosidl_typesupport_fastrtps_c.so
+[17.549s] -- Set non-toolchain portion of runtime path of "/root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/wx250s_interface_s__rosidl_typesupport_fastrtps_c.so" to ""
+[17.549s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/wx250s_interface_s__rosidl_typesupport_introspection_c.so
+[17.550s] -- Set non-toolchain portion of runtime path of "/root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/wx250s_interface_s__rosidl_typesupport_introspection_c.so" to ""
+[17.550s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/wx250s_interface_s__rosidl_typesupport_c.so
+[17.551s] -- Set non-toolchain portion of runtime path of "/root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/wx250s_interface_s__rosidl_typesupport_c.so" to ""
+[17.552s] -- Installing: /root/mxen_ws/install/wx250s_interface/lib/libwx250s_interface__rosidl_generator_py.so
+[17.553s] -- Set non-toolchain portion of runtime path of "/root/mxen_ws/install/wx250s_interface/lib/libwx250s_interface__rosidl_generator_py.so" to ""
+[17.554s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/ament_index/resource_index/rust_packages/wx250s_interface
+[17.554s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/rust
+[17.555s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/rust/build.rs
+[17.556s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/rust/Cargo.toml
+[17.556s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/rust/src
+[17.557s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/rust/src/action
+[17.558s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/rust/src/action/rmw.rs
+[17.559s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/rust/src/action.rs
+[17.559s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/rust/src/lib.rs
+[17.559s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/action/JointPTP.idl
+[17.560s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/action/JointPTP.action
+[17.561s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/ament_index/resource_index/package_run_dependencies/wx250s_interface
+[17.561s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/ament_index/resource_index/parent_prefix_path/wx250s_interface
+[17.562s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/environment/ament_prefix_path.sh
+[17.562s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/environment/ament_prefix_path.dsv
+[17.562s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/environment/path.sh
+[17.563s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/environment/path.dsv
+[17.563s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/local_setup.bash
+[17.563s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/local_setup.sh
+[17.564s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/local_setup.zsh
+[17.564s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/local_setup.dsv
+[17.564s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/package.dsv
+[17.565s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/ament_index/resource_index/packages/wx250s_interface
+[17.566s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/export_wx250s_interface__rosidl_generator_cExport.cmake
+[17.566s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/export_wx250s_interface__rosidl_generator_cExport-noconfig.cmake
+[17.566s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/export_wx250s_interface__rosidl_typesupport_fastrtps_cExport.cmake
+[17.567s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/export_wx250s_interface__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[17.567s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/wx250s_interface__rosidl_typesupport_introspection_cExport.cmake
+[17.568s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/wx250s_interface__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[17.568s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/wx250s_interface__rosidl_typesupport_cExport.cmake
+[17.568s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/wx250s_interface__rosidl_typesupport_cExport-noconfig.cmake
+[17.569s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/export_wx250s_interface__rosidl_generator_cppExport.cmake
+[17.569s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/export_wx250s_interface__rosidl_typesupport_fastrtps_cppExport.cmake
+[17.570s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/export_wx250s_interface__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[17.570s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/wx250s_interface__rosidl_typesupport_introspection_cppExport.cmake
+[17.571s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/wx250s_interface__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[17.571s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/wx250s_interface__rosidl_typesupport_cppExport.cmake
+[17.572s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/wx250s_interface__rosidl_typesupport_cppExport-noconfig.cmake
+[17.572s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/export_wx250s_interface__rosidl_generator_pyExport.cmake
+[17.572s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/export_wx250s_interface__rosidl_generator_pyExport-noconfig.cmake
+[17.573s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/rosidl_cmake-extras.cmake
+[17.573s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/ament_cmake_export_dependencies-extras.cmake
+[17.573s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/ament_cmake_export_include_directories-extras.cmake
+[17.573s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/ament_cmake_export_libraries-extras.cmake
+[17.574s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/ament_cmake_export_targets-extras.cmake
+[17.574s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[17.574s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[17.575s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/wx250s_interfaceConfig.cmake
+[17.575s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/wx250s_interfaceConfig-version.cmake
+[17.575s] -- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/package.xml
+[17.579s] Invoked command in '/root/mxen_ws/build/wx250s_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/mxen_ws/install/wx250s:/opt/ros/kilted /usr/bin/cmake --install /root/mxen_ws/build/wx250s_interface

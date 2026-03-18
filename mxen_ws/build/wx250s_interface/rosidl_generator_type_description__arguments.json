@@ -1,0 +1,13 @@
+{
+  "package_name": "wx250s_interface",
+  "output_dir": "/root/mxen_ws/build/wx250s_interface/rosidl_generator_type_description/wx250s_interface",
+  "idl_tuples": [
+    "/root/mxen_ws/build/wx250s_interface/rosidl_adapter/wx250s_interface:action/JointPTP.idl"
+  ],
+  "include_paths": [
+    "service_msgs:/opt/ros/kilted/share/service_msgs",
+    "builtin_interfaces:/opt/ros/kilted/share/builtin_interfaces",
+    "action_msgs:/opt/ros/kilted/share/action_msgs",
+    "unique_identifier_msgs:/opt/ros/kilted/share/unique_identifier_msgs"
+  ]
+}

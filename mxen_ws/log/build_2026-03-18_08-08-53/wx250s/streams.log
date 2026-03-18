@@ -1,0 +1,24 @@
+[1.390s] Invoking command in '/root/mxen_ws/src/wx250s': PYTHONPATH=/root/mxen_ws/build/wx250s/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/mxen_ws/install/wx250s/lib/python3.12/site-packages:/root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages:/root/mxen_ws/install/wx250s/lib/python3.12/site-packages:/opt/ros/kilted/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/wx250s build --build-base /root/mxen_ws/build/wx250s/build install --record /root/mxen_ws/build/wx250s/install.log --single-version-externally-managed install_data
+[1.850s] running egg_info
+[1.872s] writing ../../build/wx250s/wx250s.egg-info/PKG-INFO
+[1.873s] writing dependency_links to ../../build/wx250s/wx250s.egg-info/dependency_links.txt
+[1.873s] writing entry points to ../../build/wx250s/wx250s.egg-info/entry_points.txt
+[1.874s] writing requirements to ../../build/wx250s/wx250s.egg-info/requires.txt
+[1.874s] writing top-level names to ../../build/wx250s/wx250s.egg-info/top_level.txt
+[1.928s] reading manifest file '../../build/wx250s/wx250s.egg-info/SOURCES.txt'
+[1.930s] writing manifest file '../../build/wx250s/wx250s.egg-info/SOURCES.txt'
+[1.931s] running build
+[1.931s] running build_py
+[1.933s] running install
+[1.946s] running install_lib
+[1.963s] running install_data
+[1.964s] running install_egg_info
+[1.982s] removing '/root/mxen_ws/install/wx250s/lib/python3.12/site-packages/wx250s-0.0.0-py3.12.egg-info' (and everything under it)
+[1.983s] Copying ../../build/wx250s/wx250s.egg-info to /root/mxen_ws/install/wx250s/lib/python3.12/site-packages/wx250s-0.0.0-py3.12.egg-info
+[1.985s] running install_scripts
+[2.186s] Installing gripper script to /root/mxen_ws/install/wx250s/lib/wx250s
+[2.187s] Installing homing script to /root/mxen_ws/install/wx250s/lib/wx250s
+[2.187s] Installing joint_ptp script to /root/mxen_ws/install/wx250s/lib/wx250s
+[2.187s] Installing joint_state script to /root/mxen_ws/install/wx250s/lib/wx250s
+[2.187s] writing list of installed files to '/root/mxen_ws/build/wx250s/install.log'
+[2.240s] Invoked command in '/root/mxen_ws/src/wx250s' returned '0': PYTHONPATH=/root/mxen_ws/build/wx250s/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/mxen_ws/install/wx250s/lib/python3.12/site-packages:/root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages:/root/mxen_ws/install/wx250s/lib/python3.12/site-packages:/opt/ros/kilted/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/wx250s build --build-base /root/mxen_ws/build/wx250s/build install --record /root/mxen_ws/build/wx250s/install.log --single-version-externally-managed install_data

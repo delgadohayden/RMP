@@ -1,0 +1,228 @@
+[0.000000] (-) TimerEvent: {}
+[0.004506] (wx250s_interface) JobQueued: {'identifier': 'wx250s_interface', 'dependencies': OrderedDict()}
+[0.004745] (wx250s) JobQueued: {'identifier': 'wx250s', 'dependencies': OrderedDict({'wx250s_interface': '/root/mxen_ws/install/wx250s_interface'})}
+[0.004902] (wx250s_interface) JobStarted: {'identifier': 'wx250s_interface'}
+[0.030136] (wx250s_interface) JobProgress: {'identifier': 'wx250s_interface', 'progress': 'cmake'}
+[0.031601] (wx250s_interface) JobProgress: {'identifier': 'wx250s_interface', 'progress': 'build'}
+[0.033255] (wx250s_interface) Command: {'cmd': ['/usr/bin/cmake', '--build', '/root/mxen_ws/build/wx250s_interface', '--', '-j8', '-l8'], 'cwd': '/root/mxen_ws/build/wx250s_interface', 'env': OrderedDict({'HOSTNAME': '869357d9893f', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/root/mxen_ws/install/wx250s_interface/lib:/opt/ros/kilted/lib/x86_64-linux-gnu:/opt/ros/kilted/lib', 'HOME': '/root', 'OLDPWD': '/root/mxen_ws/src', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/root/mxen_ws/install', 'ROS_DISTRO': 'kilted', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'PATH': '/opt/ros/kilted/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/root/mxen_ws/install/wx250s:/root/mxen_ws/install/wx250s_interface:/opt/ros/kilted', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/root/mxen_ws/build/wx250s_interface', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/root/mxen_ws/install/wx250s/lib/python3.12/site-packages:/root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages:/opt/ros/kilted/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/root/mxen_ws/install/wx250s_interface:/root/mxen_ws/install/wx250s:/opt/ros/kilted'}), 'shell': False}
+[0.098603] (-) TimerEvent: {}
+[0.134071] (wx250s_interface) StdoutLine: {'line': b'[  2%] Built target wx250s_interface__rosidl_generator_type_description\n'}
+[0.135025] (wx250s_interface) StdoutLine: {'line': b'[  5%] Built target wx250s_interface__rs\n'}
+[0.151027] (wx250s_interface) StdoutLine: {'line': b'[  5%] Built target ament_cmake_python_copy_wx250s_interface\n'}
+[0.169820] (wx250s_interface) StdoutLine: {'line': b'[  8%] Built target wx250s_interface__cpp\n'}
+[0.170407] (wx250s_interface) StdoutLine: {'line': b'[ 22%] Built target wx250s_interface__rosidl_generator_c\n'}
+[0.200800] (-) TimerEvent: {}
+[0.223096] (wx250s_interface) StdoutLine: {'line': b'[ 34%] Built target wx250s_interface__rosidl_typesupport_c\n'}
+[0.223460] (wx250s_interface) StdoutLine: {'line': b'[ 40%] Built target wx250s_interface__rosidl_typesupport_introspection_c\n'}
+[0.223621] (wx250s_interface) StdoutLine: {'line': b'[ 48%] Built target wx250s_interface__rosidl_typesupport_fastrtps_c\n'}
+[0.224002] (wx250s_interface) StdoutLine: {'line': b'[ 65%] Built target wx250s_interface__rosidl_typesupport_cpp\n'}
+[0.224177] (wx250s_interface) StdoutLine: {'line': b'[ 65%] Built target wx250s_interface__rosidl_typesupport_introspection_cpp\n'}
+[0.229117] (wx250s_interface) StdoutLine: {'line': b'[ 74%] Built target wx250s_interface__rosidl_typesupport_fastrtps_cpp\n'}
+[0.263120] (wx250s_interface) StdoutLine: {'line': b'[ 74%] Built target wx250s_interface\n'}
+[0.298871] (wx250s_interface) StdoutLine: {'line': b'[ 77%] Built target wx250s_interface__py\n'}
+[0.301048] (-) TimerEvent: {}
+[0.350112] (wx250s_interface) StdoutLine: {'line': b'[ 82%] Built target wx250s_interface__rosidl_generator_py\n'}
+[0.396786] (wx250s_interface) StdoutLine: {'line': b'[ 88%] Built target wx250s_interface_s__rosidl_typesupport_c\n'}
+[0.399101] (wx250s_interface) StdoutLine: {'line': b'[100%] Built target wx250s_interface_s__rosidl_typesupport_introspection_c\n'}
+[0.399446] (wx250s_interface) StdoutLine: {'line': b'[100%] Built target wx250s_interface_s__rosidl_typesupport_fastrtps_c\n'}
+[0.401400] (-) TimerEvent: {}
+[0.501916] (-) TimerEvent: {}
+[0.520981] (wx250s_interface) StdoutLine: {'line': b'running egg_info\n'}
+[0.540218] (wx250s_interface) StdoutLine: {'line': b'writing wx250s_interface.egg-info/PKG-INFO\n'}
+[0.542233] (wx250s_interface) StdoutLine: {'line': b'writing dependency_links to wx250s_interface.egg-info/dependency_links.txt\n'}
+[0.542559] (wx250s_interface) StdoutLine: {'line': b'writing top-level names to wx250s_interface.egg-info/top_level.txt\n'}
+[0.602066] (-) TimerEvent: {}
+[0.606277] (wx250s_interface) StdoutLine: {'line': b"reading manifest file 'wx250s_interface.egg-info/SOURCES.txt'\n"}
+[0.607097] (wx250s_interface) StdoutLine: {'line': b"writing manifest file 'wx250s_interface.egg-info/SOURCES.txt'\n"}
+[0.651414] (wx250s_interface) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_wx250s_interface_egg\n'}
+[0.671677] (wx250s_interface) CommandEnded: {'returncode': 0}
+[0.674987] (wx250s_interface) JobProgress: {'identifier': 'wx250s_interface', 'progress': 'install'}
+[0.693162] (wx250s_interface) Command: {'cmd': ['/usr/bin/cmake', '--install', '/root/mxen_ws/build/wx250s_interface'], 'cwd': '/root/mxen_ws/build/wx250s_interface', 'env': OrderedDict({'HOSTNAME': '869357d9893f', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/root/mxen_ws/install/wx250s_interface/lib:/opt/ros/kilted/lib/x86_64-linux-gnu:/opt/ros/kilted/lib', 'HOME': '/root', 'OLDPWD': '/root/mxen_ws/src', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/root/mxen_ws/install', 'ROS_DISTRO': 'kilted', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'PATH': '/opt/ros/kilted/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/root/mxen_ws/install/wx250s:/root/mxen_ws/install/wx250s_interface:/opt/ros/kilted', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/root/mxen_ws/build/wx250s_interface', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/root/mxen_ws/install/wx250s/lib/python3.12/site-packages:/root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages:/opt/ros/kilted/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/root/mxen_ws/install/wx250s_interface:/root/mxen_ws/install/wx250s:/opt/ros/kilted'}), 'shell': False}
+[0.702401] (-) TimerEvent: {}
+[0.715838] (wx250s_interface) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.716818] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/ament_index/resource_index/rosidl_interfaces/wx250s_interface\n'}
+[0.717630] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/action/JointPTP.json\n'}
+[0.718115] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface\n'}
+[0.718961] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/msg\n'}
+[0.719399] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/msg/rosidl_generator_c__visibility_control.h\n'}
+[0.719883] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action\n'}
+[0.720498] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/joint_ptp.h\n'}
+[0.721506] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail\n'}
+[0.721799] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__type_support.h\n'}
+[0.722408] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__functions.h\n'}
+[0.722908] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__type_support.c\n'}
+[0.723495] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__struct.h\n'}
+[0.724119] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__description.c\n'}
+[0.724767] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__functions.c\n'}
+[0.725542] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/environment/library_path.sh\n'}
+[0.726100] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/environment/library_path.dsv\n'}
+[0.726711] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/lib/libwx250s_interface__rosidl_generator_c.so\n'}
+[0.727343] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface\n'}
+[0.728208] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/msg\n'}
+[0.728769] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[0.729478] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action\n'}
+[0.730449] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail\n'}
+[0.731666] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__rosidl_typesupport_fastrtps_c.h\n'}
+[0.732351] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/lib/libwx250s_interface__rosidl_typesupport_fastrtps_c.so\n'}
+[0.732974] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface\n'}
+[0.733514] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/msg\n'}
+[0.734571] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[0.735411] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action\n'}
+[0.735852] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail\n'}
+[0.736438] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__rosidl_typesupport_introspection_c.h\n'}
+[0.737170] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__type_support.c\n'}
+[0.737689] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/lib/libwx250s_interface__rosidl_typesupport_introspection_c.so\n'}
+[0.738188] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/lib/libwx250s_interface__rosidl_typesupport_c.so\n'}
+[0.738682] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface\n'}
+[0.739411] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/msg\n'}
+[0.739586] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[0.739747] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action\n'}
+[0.739955] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/joint_ptp.hpp\n'}
+[0.740165] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail\n'}
+[0.740354] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__type_support.hpp\n'}
+[0.740662] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__builder.hpp\n'}
+[0.741100] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__traits.hpp\n'}
+[0.741424] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__struct.hpp\n'}
+[0.741748] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface\n'}
+[0.742070] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/msg\n'}
+[0.742387] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[0.742708] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action\n'}
+[0.743033] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail\n'}
+[0.743330] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/dds_fastrtps\n'}
+[0.743600] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.743842] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/lib/libwx250s_interface__rosidl_typesupport_fastrtps_cpp.so\n'}
+[0.744136] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface\n'}
+[0.744430] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action\n'}
+[0.744797] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail\n'}
+[0.745349] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__type_support.cpp\n'}
+[0.745500] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/include/wx250s_interface/wx250s_interface/action/detail/joint_ptp__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.746262] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/lib/libwx250s_interface__rosidl_typesupport_introspection_cpp.so\n'}
+[0.746854] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/lib/libwx250s_interface__rosidl_typesupport_cpp.so\n'}
+[0.747124] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/environment/pythonpath.sh\n'}
+[0.747375] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/environment/pythonpath.dsv\n'}
+[0.747637] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface-0.0.0-py3.12.egg-info\n'}
+[0.748049] (wx250s_interface) StdoutLine: {'line': b'-- Installing: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[0.748363] (wx250s_interface) StdoutLine: {'line': b'-- Installing: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[0.748667] (wx250s_interface) StdoutLine: {'line': b'-- Installing: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[0.749333] (wx250s_interface) StdoutLine: {'line': b'-- Installing: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[0.749853] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface\n'}
+[0.750374] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/wx250s_interface_s__rosidl_typesupport_introspection_c.so\n'}
+[0.750725] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/_wx250s_interface_s.ep.rosidl_typesupport_c.c\n'}
+[0.750976] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/action\n'}
+[0.751218] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/action/_joint_ptp.py\n'}
+[0.751457] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/action/__init__.py\n'}
+[0.751770] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/action/_joint_ptp_s.c\n'}
+[0.752260] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/_wx250s_interface_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[0.752524] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/__init__.py\n'}
+[0.752764] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/wx250s_interface_s__rosidl_typesupport_fastrtps_c.so\n'}
+[0.753493] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/_wx250s_interface_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[0.753754] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/wx250s_interface_s__rosidl_typesupport_c.so\n'}
+[0.804836] (-) TimerEvent: {}
+[0.822277] (wx250s_interface) StdoutLine: {'line': b"Listing '/root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface'...\n"}
+[0.822641] (wx250s_interface) StdoutLine: {'line': b"Listing '/root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/action'...\n"}
+[0.830686] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/wx250s_interface_s__rosidl_typesupport_fastrtps_c.so\n'}
+[0.831569] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/wx250s_interface_s__rosidl_typesupport_introspection_c.so\n'}
+[0.831896] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages/wx250s_interface/wx250s_interface_s__rosidl_typesupport_c.so\n'}
+[0.832605] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/lib/libwx250s_interface__rosidl_generator_py.so\n'}
+[0.833132] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/ament_index/resource_index/rust_packages/wx250s_interface\n'}
+[0.833645] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/rust\n'}
+[0.834057] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/rust/build.rs\n'}
+[0.834409] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/rust/Cargo.toml\n'}
+[0.834776] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/rust/src\n'}
+[0.835068] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/rust/src/action\n'}
+[0.835238] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/rust/src/action/rmw.rs\n'}
+[0.835668] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/rust/src/action.rs\n'}
+[0.836156] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/rust/src/lib.rs\n'}
+[0.836516] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/action/JointPTP.idl\n'}
+[0.837148] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/action/JointPTP.action\n'}
+[0.837527] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/ament_index/resource_index/package_run_dependencies/wx250s_interface\n'}
+[0.837888] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/ament_index/resource_index/parent_prefix_path/wx250s_interface\n'}
+[0.838232] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/environment/ament_prefix_path.sh\n'}
+[0.838818] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/environment/ament_prefix_path.dsv\n'}
+[0.839100] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/environment/path.sh\n'}
+[0.839524] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/environment/path.dsv\n'}
+[0.840089] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/local_setup.bash\n'}
+[0.840557] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/local_setup.sh\n'}
+[0.840767] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/local_setup.zsh\n'}
+[0.841020] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/local_setup.dsv\n'}
+[0.841129] (wx250s_interface) StdoutLine: {'line': b'-- Installing: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/package.dsv\n'}
+[0.841231] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/ament_index/resource_index/packages/wx250s_interface\n'}
+[0.841342] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/export_wx250s_interface__rosidl_generator_cExport.cmake\n'}
+[0.841461] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/export_wx250s_interface__rosidl_generator_cExport-noconfig.cmake\n'}
+[0.841636] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/export_wx250s_interface__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[0.841923] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/export_wx250s_interface__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[0.842077] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/wx250s_interface__rosidl_typesupport_introspection_cExport.cmake\n'}
+[0.842167] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/wx250s_interface__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[0.842248] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/wx250s_interface__rosidl_typesupport_cExport.cmake\n'}
+[0.842388] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/wx250s_interface__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[0.842504] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/export_wx250s_interface__rosidl_generator_cppExport.cmake\n'}
+[0.842663] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/export_wx250s_interface__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[0.842994] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/export_wx250s_interface__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[0.843263] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/wx250s_interface__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[0.843426] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/wx250s_interface__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[0.843699] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/wx250s_interface__rosidl_typesupport_cppExport.cmake\n'}
+[0.844016] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/wx250s_interface__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[0.844295] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/export_wx250s_interface__rosidl_generator_pyExport.cmake\n'}
+[0.844461] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/export_wx250s_interface__rosidl_generator_pyExport-noconfig.cmake\n'}
+[0.844630] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/rosidl_cmake-extras.cmake\n'}
+[0.845308] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[0.845936] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[0.846495] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[0.846866] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[0.849040] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[0.849816] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[0.850261] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/wx250s_interfaceConfig.cmake\n'}
+[0.850717] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/cmake/wx250s_interfaceConfig-version.cmake\n'}
+[0.851130] (wx250s_interface) StdoutLine: {'line': b'-- Up-to-date: /root/mxen_ws/install/wx250s_interface/share/wx250s_interface/package.xml\n'}
+[0.852884] (wx250s_interface) CommandEnded: {'returncode': 0}
+[0.907122] (-) TimerEvent: {}
+[0.912685] (wx250s_interface) JobEnded: {'identifier': 'wx250s_interface', 'rc': 0}
+[0.915443] (wx250s) JobStarted: {'identifier': 'wx250s'}
+[1.007701] (-) TimerEvent: {}
+[1.108465] (-) TimerEvent: {}
+[1.211361] (-) TimerEvent: {}
+[1.312381] (-) TimerEvent: {}
+[1.415027] (-) TimerEvent: {}
+[1.517344] (-) TimerEvent: {}
+[1.618151] (-) TimerEvent: {}
+[1.718976] (-) TimerEvent: {}
+[1.819560] (-) TimerEvent: {}
+[1.920145] (-) TimerEvent: {}
+[2.020783] (-) TimerEvent: {}
+[2.121426] (-) TimerEvent: {}
+[2.222156] (-) TimerEvent: {}
+[2.302911] (wx250s) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/wx250s', 'build', '--build-base', '/root/mxen_ws/build/wx250s/build', 'install', '--record', '/root/mxen_ws/build/wx250s/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/root/mxen_ws/src/wx250s', 'env': {'HOSTNAME': '869357d9893f', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/root/mxen_ws/install/wx250s_interface/lib:/opt/ros/kilted/lib/x86_64-linux-gnu:/opt/ros/kilted/lib', 'HOME': '/root', 'OLDPWD': '/root/mxen_ws/src', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/root/mxen_ws/install', 'ROS_DISTRO': 'kilted', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'PATH': '/opt/ros/kilted/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/root/mxen_ws/install/wx250s:/root/mxen_ws/install/wx250s_interface:/opt/ros/kilted', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/root/mxen_ws/build/wx250s', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/root/mxen_ws/build/wx250s/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/mxen_ws/install/wx250s/lib/python3.12/site-packages:/root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages:/root/mxen_ws/install/wx250s/lib/python3.12/site-packages:/opt/ros/kilted/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/root/mxen_ws/install/wx250s_interface'}, 'shell': False}
+[2.322400] (-) TimerEvent: {}
+[2.423149] (-) TimerEvent: {}
+[2.523865] (-) TimerEvent: {}
+[2.624858] (-) TimerEvent: {}
+[2.725690] (-) TimerEvent: {}
+[2.764970] (wx250s) StdoutLine: {'line': b'running egg_info\n'}
+[2.787306] (wx250s) StdoutLine: {'line': b'writing ../../build/wx250s/wx250s.egg-info/PKG-INFO\n'}
+[2.787977] (wx250s) StdoutLine: {'line': b'writing dependency_links to ../../build/wx250s/wx250s.egg-info/dependency_links.txt\n'}
+[2.788731] (wx250s) StdoutLine: {'line': b'writing entry points to ../../build/wx250s/wx250s.egg-info/entry_points.txt\n'}
+[2.789348] (wx250s) StdoutLine: {'line': b'writing requirements to ../../build/wx250s/wx250s.egg-info/requires.txt\n'}
+[2.789794] (wx250s) StdoutLine: {'line': b'writing top-level names to ../../build/wx250s/wx250s.egg-info/top_level.txt\n'}
+[2.825955] (-) TimerEvent: {}
+[2.843124] (wx250s) StdoutLine: {'line': b"reading manifest file '../../build/wx250s/wx250s.egg-info/SOURCES.txt'\n"}
+[2.845507] (wx250s) StdoutLine: {'line': b"writing manifest file '../../build/wx250s/wx250s.egg-info/SOURCES.txt'\n"}
+[2.846252] (wx250s) StdoutLine: {'line': b'running build\n'}
+[2.846511] (wx250s) StdoutLine: {'line': b'running build_py\n'}
+[2.848495] (wx250s) StdoutLine: {'line': b'running install\n'}
+[2.860861] (wx250s) StdoutLine: {'line': b'running install_lib\n'}
+[2.878630] (wx250s) StdoutLine: {'line': b'running install_data\n'}
+[2.878985] (wx250s) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.897509] (wx250s) StdoutLine: {'line': b"removing '/root/mxen_ws/install/wx250s/lib/python3.12/site-packages/wx250s-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[2.898414] (wx250s) StdoutLine: {'line': b'Copying ../../build/wx250s/wx250s.egg-info to /root/mxen_ws/install/wx250s/lib/python3.12/site-packages/wx250s-0.0.0-py3.12.egg-info\n'}
+[2.900806] (wx250s) StdoutLine: {'line': b'running install_scripts\n'}
+[2.926300] (-) TimerEvent: {}
+[3.027050] (-) TimerEvent: {}
+[3.097610] (wx250s) StdoutLine: {'line': b'Installing gripper script to /root/mxen_ws/install/wx250s/lib/wx250s\n'}
+[3.101910] (wx250s) StdoutLine: {'line': b'Installing homing script to /root/mxen_ws/install/wx250s/lib/wx250s\n'}
+[3.102057] (wx250s) StdoutLine: {'line': b'Installing joint_ptp script to /root/mxen_ws/install/wx250s/lib/wx250s\n'}
+[3.102158] (wx250s) StdoutLine: {'line': b'Installing joint_state script to /root/mxen_ws/install/wx250s/lib/wx250s\n'}
+[3.102254] (wx250s) StdoutLine: {'line': b"writing list of installed files to '/root/mxen_ws/build/wx250s/install.log'\n"}
+[3.127279] (-) TimerEvent: {}
+[3.155016] (wx250s) CommandEnded: {'returncode': 0}
+[3.181452] (wx250s) JobEnded: {'identifier': 'wx250s', 'rc': 0}
+[3.185835] (-) EventReactorShutdown: {}

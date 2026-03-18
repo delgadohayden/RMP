@@ -1,0 +1,207 @@
+[0.303s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.304s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x796fb3545ee0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x796fb3371910>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x796fb3371910>>, mixin_verb=('build',))
+[0.442s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.443s] INFO:colcon.colcon_metadata.package_discovery.colcon_meta:Using configuration from '/root/.colcon/metadata/default/Gazebo.meta'
+[0.443s] INFO:colcon.colcon_metadata.package_discovery.colcon_meta:Using configuration from '/root/.colcon/metadata/default/fastdds.meta'
+[0.444s] INFO:colcon.colcon_metadata.package_discovery.colcon_meta:Using configuration from '/root/.colcon/metadata/default/fastrtps.meta'
+[0.444s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.444s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.444s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.444s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.445s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.446s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/root/mxen_ws'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.502s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.502s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.502s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.502s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.502s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.503s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.503s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.503s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.503s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.504s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.504s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.504s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.504s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.504s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.504s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.504s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.505s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.505s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.505s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.505s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.505s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.505s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.505s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.505s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.505s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.505s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.506s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.506s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.506s] Level 1:colcon.colcon_core.package_identification:_identify(src/wx250s) by extensions ['ignore', 'ignore_ament_install']
+[0.506s] Level 1:colcon.colcon_core.package_identification:_identify(src/wx250s) by extension 'ignore'
+[0.506s] Level 1:colcon.colcon_core.package_identification:_identify(src/wx250s) by extension 'ignore_ament_install'
+[0.506s] Level 1:colcon.colcon_core.package_identification:_identify(src/wx250s) by extensions ['colcon_pkg']
+[0.506s] Level 1:colcon.colcon_core.package_identification:_identify(src/wx250s) by extension 'colcon_pkg'
+[0.506s] Level 1:colcon.colcon_core.package_identification:_identify(src/wx250s) by extensions ['colcon_meta']
+[0.506s] Level 1:colcon.colcon_core.package_identification:_identify(src/wx250s) by extension 'colcon_meta'
+[0.506s] Level 1:colcon.colcon_core.package_identification:_identify(src/wx250s) by extensions ['ros']
+[0.506s] Level 1:colcon.colcon_core.package_identification:_identify(src/wx250s) by extension 'ros'
+[0.511s] DEBUG:colcon.colcon_core.package_identification:Package 'src/wx250s' with type 'ros.ament_python' and name 'wx250s'
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(src/wx250s_interface) by extensions ['ignore', 'ignore_ament_install']
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(src/wx250s_interface) by extension 'ignore'
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(src/wx250s_interface) by extension 'ignore_ament_install'
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(src/wx250s_interface) by extensions ['colcon_pkg']
+[0.512s] Level 1:colcon.colcon_core.package_identification:_identify(src/wx250s_interface) by extension 'colcon_pkg'
+[0.512s] Level 1:colcon.colcon_core.package_identification:_identify(src/wx250s_interface) by extensions ['colcon_meta']
+[0.512s] Level 1:colcon.colcon_core.package_identification:_identify(src/wx250s_interface) by extension 'colcon_meta'
+[0.512s] Level 1:colcon.colcon_core.package_identification:_identify(src/wx250s_interface) by extensions ['ros']
+[0.512s] Level 1:colcon.colcon_core.package_identification:_identify(src/wx250s_interface) by extension 'ros'
+[0.512s] DEBUG:colcon.colcon_core.package_identification:Package 'src/wx250s_interface' with type 'ros.ament_cmake' and name 'wx250s_interface'
+[0.513s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.513s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.513s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.513s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.513s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.538s] Level 5:colcon.colcon_core.verb:set package 'wx250s_interface' build argument 'cmake_args' from command line to 'None'
+[0.539s] Level 5:colcon.colcon_core.verb:set package 'wx250s_interface' build argument 'cmake_target' from command line to 'None'
+[0.539s] Level 5:colcon.colcon_core.verb:set package 'wx250s_interface' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.539s] Level 5:colcon.colcon_core.verb:set package 'wx250s_interface' build argument 'cmake_clean_cache' from command line to 'False'
+[0.539s] Level 5:colcon.colcon_core.verb:set package 'wx250s_interface' build argument 'cmake_clean_first' from command line to 'False'
+[0.539s] Level 5:colcon.colcon_core.verb:set package 'wx250s_interface' build argument 'cmake_force_configure' from command line to 'False'
+[0.539s] Level 5:colcon.colcon_core.verb:set package 'wx250s_interface' build argument 'ament_cmake_args' from command line to 'None'
+[0.539s] Level 5:colcon.colcon_core.verb:set package 'wx250s_interface' build argument 'catkin_cmake_args' from command line to 'None'
+[0.539s] Level 5:colcon.colcon_core.verb:set package 'wx250s_interface' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.539s] DEBUG:colcon.colcon_core.verb:Building package 'wx250s_interface' with the following arguments: {'ament_cmake_args': None, 'build_base': '/root/mxen_ws/build/wx250s_interface', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/root/mxen_ws/install/wx250s_interface', 'merge_install': False, 'path': '/root/mxen_ws/src/wx250s_interface', 'symlink_install': False, 'test_result_base': None}
+[0.539s] Level 5:colcon.colcon_core.verb:set package 'wx250s' build argument 'cmake_args' from command line to 'None'
+[0.539s] Level 5:colcon.colcon_core.verb:set package 'wx250s' build argument 'cmake_target' from command line to 'None'
+[0.539s] Level 5:colcon.colcon_core.verb:set package 'wx250s' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.539s] Level 5:colcon.colcon_core.verb:set package 'wx250s' build argument 'cmake_clean_cache' from command line to 'False'
+[0.540s] Level 5:colcon.colcon_core.verb:set package 'wx250s' build argument 'cmake_clean_first' from command line to 'False'
+[0.540s] Level 5:colcon.colcon_core.verb:set package 'wx250s' build argument 'cmake_force_configure' from command line to 'False'
+[0.540s] Level 5:colcon.colcon_core.verb:set package 'wx250s' build argument 'ament_cmake_args' from command line to 'None'
+[0.540s] Level 5:colcon.colcon_core.verb:set package 'wx250s' build argument 'catkin_cmake_args' from command line to 'None'
+[0.540s] Level 5:colcon.colcon_core.verb:set package 'wx250s' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.540s] DEBUG:colcon.colcon_core.verb:Building package 'wx250s' with the following arguments: {'ament_cmake_args': None, 'build_base': '/root/mxen_ws/build/wx250s', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/root/mxen_ws/install/wx250s', 'merge_install': False, 'path': '/root/mxen_ws/src/wx250s', 'symlink_install': False, 'test_result_base': None}
+[0.540s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.542s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.543s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/root/mxen_ws/src/wx250s_interface' with build type 'ament_cmake'
+[0.543s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/root/mxen_ws/src/wx250s_interface'
+[0.547s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.547s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.547s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.564s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/root/mxen_ws/build/wx250s_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/mxen_ws/install/wx250s:/opt/ros/kilted /usr/bin/cmake --build /root/mxen_ws/build/wx250s_interface -- -j8 -l8
+[1.450s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/root/mxen_ws/build/wx250s_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/mxen_ws/install/wx250s:/opt/ros/kilted /usr/bin/cmake --build /root/mxen_ws/build/wx250s_interface -- -j8 -l8
+[1.467s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/root/mxen_ws/build/wx250s_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/mxen_ws/install/wx250s:/opt/ros/kilted /usr/bin/cmake --install /root/mxen_ws/build/wx250s_interface
+[1.628s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(wx250s_interface)
+[1.630s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/root/mxen_ws/build/wx250s_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/mxen_ws/install/wx250s:/opt/ros/kilted /usr/bin/cmake --install /root/mxen_ws/build/wx250s_interface
+[1.634s] Level 1:colcon.colcon_core.environment:checking '/root/mxen_ws/install/wx250s_interface' for CMake module files
+[1.635s] Level 1:colcon.colcon_core.environment:checking '/root/mxen_ws/install/wx250s_interface' for CMake config files
+[1.636s] Level 1:colcon.colcon_core.shell:create_environment_hook('wx250s_interface', 'cmake_prefix_path')
+[1.637s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/hook/cmake_prefix_path.ps1'
+[1.639s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/hook/cmake_prefix_path.dsv'
+[1.641s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/hook/cmake_prefix_path.sh'
+[1.644s] Level 1:colcon.colcon_core.environment:checking '/root/mxen_ws/install/wx250s_interface/lib'
+[1.644s] Level 1:colcon.colcon_core.shell:create_environment_hook('wx250s_interface', 'ld_library_path_lib')
+[1.645s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/hook/ld_library_path_lib.ps1'
+[1.646s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/hook/ld_library_path_lib.dsv'
+[1.649s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/hook/ld_library_path_lib.sh'
+[1.650s] Level 1:colcon.colcon_core.environment:checking '/root/mxen_ws/install/wx250s_interface/bin'
+[1.650s] Level 1:colcon.colcon_core.environment:checking '/root/mxen_ws/install/wx250s_interface/lib/pkgconfig/wx250s_interface.pc'
+[1.655s] Level 1:colcon.colcon_core.environment:checking '/root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages'
+[1.656s] Level 1:colcon.colcon_core.shell:create_environment_hook('wx250s_interface', 'pythonpath')
+[1.656s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/hook/pythonpath.ps1'
+[1.659s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/hook/pythonpath.dsv'
+[1.660s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/hook/pythonpath.sh'
+[1.663s] Level 1:colcon.colcon_core.environment:checking '/root/mxen_ws/install/wx250s_interface/bin'
+[1.664s] INFO:colcon.colcon_core.shell:Creating package script '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/package.ps1'
+[1.666s] INFO:colcon.colcon_core.shell:Creating package descriptor '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/package.dsv'
+[1.668s] INFO:colcon.colcon_core.shell:Creating package script '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/package.sh'
+[1.670s] INFO:colcon.colcon_core.shell:Creating package script '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/package.bash'
+[1.671s] INFO:colcon.colcon_core.shell:Creating package script '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/package.zsh'
+[1.673s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/root/mxen_ws/install/wx250s_interface/share/colcon-core/packages/wx250s_interface)
+[1.675s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(wx250s_interface)
+[1.675s] Level 1:colcon.colcon_core.environment:checking '/root/mxen_ws/install/wx250s_interface' for CMake module files
+[1.678s] Level 1:colcon.colcon_core.environment:checking '/root/mxen_ws/install/wx250s_interface' for CMake config files
+[1.679s] Level 1:colcon.colcon_core.shell:create_environment_hook('wx250s_interface', 'cmake_prefix_path')
+[1.679s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/hook/cmake_prefix_path.ps1'
+[1.681s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/hook/cmake_prefix_path.dsv'
+[1.682s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/hook/cmake_prefix_path.sh'
+[1.684s] Level 1:colcon.colcon_core.environment:checking '/root/mxen_ws/install/wx250s_interface/lib'
+[1.684s] Level 1:colcon.colcon_core.shell:create_environment_hook('wx250s_interface', 'ld_library_path_lib')
+[1.685s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/hook/ld_library_path_lib.ps1'
+[1.686s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/hook/ld_library_path_lib.dsv'
+[1.687s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/hook/ld_library_path_lib.sh'
+[1.688s] Level 1:colcon.colcon_core.environment:checking '/root/mxen_ws/install/wx250s_interface/bin'
+[1.688s] Level 1:colcon.colcon_core.environment:checking '/root/mxen_ws/install/wx250s_interface/lib/pkgconfig/wx250s_interface.pc'
+[1.689s] Level 1:colcon.colcon_core.environment:checking '/root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages'
+[1.689s] Level 1:colcon.colcon_core.shell:create_environment_hook('wx250s_interface', 'pythonpath')
+[1.690s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/hook/pythonpath.ps1'
+[1.691s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/hook/pythonpath.dsv'
+[1.692s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/hook/pythonpath.sh'
+[1.694s] Level 1:colcon.colcon_core.environment:checking '/root/mxen_ws/install/wx250s_interface/bin'
+[1.695s] INFO:colcon.colcon_core.shell:Creating package script '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/package.ps1'
+[1.697s] INFO:colcon.colcon_core.shell:Creating package descriptor '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/package.dsv'
+[1.698s] INFO:colcon.colcon_core.shell:Creating package script '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/package.sh'
+[1.700s] INFO:colcon.colcon_core.shell:Creating package script '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/package.bash'
+[1.701s] INFO:colcon.colcon_core.shell:Creating package script '/root/mxen_ws/install/wx250s_interface/share/wx250s_interface/package.zsh'
+[1.702s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/root/mxen_ws/install/wx250s_interface/share/colcon-core/packages/wx250s_interface)
+[1.703s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/root/mxen_ws/src/wx250s' with build type 'ament_python'
+[1.705s] Level 1:colcon.colcon_core.shell:create_environment_hook('wx250s', 'ament_prefix_path')
+[1.706s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/mxen_ws/install/wx250s/share/wx250s/hook/ament_prefix_path.ps1'
+[1.709s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/mxen_ws/install/wx250s/share/wx250s/hook/ament_prefix_path.dsv'
+[1.711s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/mxen_ws/install/wx250s/share/wx250s/hook/ament_prefix_path.sh'
+[1.713s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.713s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.509s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/root/mxen_ws/src/wx250s'
+[1.509s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.509s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.408s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/root/mxen_ws/src/wx250s': PYTHONPATH=/root/mxen_ws/build/wx250s/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/mxen_ws/install/wx250s/lib/python3.12/site-packages:/root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages:/root/mxen_ws/install/wx250s/lib/python3.12/site-packages:/opt/ros/kilted/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/wx250s build --build-base /root/mxen_ws/build/wx250s/build install --record /root/mxen_ws/build/wx250s/install.log --single-version-externally-managed install_data
+[3.390s] Level 1:colcon.colcon_core.environment:checking '/root/mxen_ws/install/wx250s' for CMake module files
+[3.393s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/root/mxen_ws/src/wx250s' returned '0': PYTHONPATH=/root/mxen_ws/build/wx250s/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/mxen_ws/install/wx250s/lib/python3.12/site-packages:/root/mxen_ws/install/wx250s_interface/lib/python3.12/site-packages:/root/mxen_ws/install/wx250s/lib/python3.12/site-packages:/opt/ros/kilted/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/wx250s build --build-base /root/mxen_ws/build/wx250s/build install --record /root/mxen_ws/build/wx250s/install.log --single-version-externally-managed install_data
+[3.394s] Level 1:colcon.colcon_core.environment:checking '/root/mxen_ws/install/wx250s' for CMake config files
+[3.394s] Level 1:colcon.colcon_core.environment:checking '/root/mxen_ws/install/wx250s/lib'
+[3.395s] Level 1:colcon.colcon_core.environment:checking '/root/mxen_ws/install/wx250s/bin'
+[3.395s] Level 1:colcon.colcon_core.environment:checking '/root/mxen_ws/install/wx250s/lib/pkgconfig/wx250s.pc'
+[3.395s] Level 1:colcon.colcon_core.environment:checking '/root/mxen_ws/install/wx250s/lib/python3.12/site-packages'
+[3.396s] Level 1:colcon.colcon_core.shell:create_environment_hook('wx250s', 'pythonpath')
+[3.396s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/mxen_ws/install/wx250s/share/wx250s/hook/pythonpath.ps1'
+[3.397s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/mxen_ws/install/wx250s/share/wx250s/hook/pythonpath.dsv'
+[3.398s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/mxen_ws/install/wx250s/share/wx250s/hook/pythonpath.sh'
+[3.399s] Level 1:colcon.colcon_core.environment:checking '/root/mxen_ws/install/wx250s/bin'
+[3.399s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(wx250s)
+[3.400s] INFO:colcon.colcon_core.shell:Creating package script '/root/mxen_ws/install/wx250s/share/wx250s/package.ps1'
+[3.401s] INFO:colcon.colcon_core.shell:Creating package descriptor '/root/mxen_ws/install/wx250s/share/wx250s/package.dsv'
+[3.401s] INFO:colcon.colcon_core.shell:Creating package script '/root/mxen_ws/install/wx250s/share/wx250s/package.sh'
+[3.402s] INFO:colcon.colcon_core.shell:Creating package script '/root/mxen_ws/install/wx250s/share/wx250s/package.bash'
+[3.402s] INFO:colcon.colcon_core.shell:Creating package script '/root/mxen_ws/install/wx250s/share/wx250s/package.zsh'
+[3.403s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/root/mxen_ws/install/wx250s/share/colcon-core/packages/wx250s)
+[3.404s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[3.405s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[3.406s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[3.407s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[3.418s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[3.418s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[3.418s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[3.418s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[3.419s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.NotSupported: Unable to autolaunch a dbus-daemon without a $DISPLAY for X11
+[3.419s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[3.419s] INFO:colcon.colcon_core.shell:Creating prefix script '/root/mxen_ws/install/local_setup.ps1'
+[3.421s] INFO:colcon.colcon_core.shell:Creating prefix util module '/root/mxen_ws/install/_local_setup_util_ps1.py'
+[3.424s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/root/mxen_ws/install/setup.ps1'
+[3.426s] INFO:colcon.colcon_core.shell:Creating prefix script '/root/mxen_ws/install/local_setup.sh'
+[3.427s] INFO:colcon.colcon_core.shell:Creating prefix util module '/root/mxen_ws/install/_local_setup_util_sh.py'
+[3.430s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/root/mxen_ws/install/setup.sh'
+[3.431s] INFO:colcon.colcon_core.shell:Creating prefix script '/root/mxen_ws/install/local_setup.bash'
+[3.432s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/root/mxen_ws/install/setup.bash'
+[3.434s] INFO:colcon.colcon_core.shell:Creating prefix script '/root/mxen_ws/install/local_setup.zsh'
+[3.434s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/root/mxen_ws/install/setup.zsh'

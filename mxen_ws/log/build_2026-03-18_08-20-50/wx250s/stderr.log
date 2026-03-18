@@ -1,0 +1,5 @@
+  File "/root/mxen_ws/install/wx250s/lib/python3.12/site-packages/wx250s/xarmclient_mock.py", line 13
+    def grip(self == 1):
+                  ^^
+SyntaxError: invalid syntax
+
